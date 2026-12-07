@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "TechNote(CDC(Change Data Capture)와 최종 DELTA(Final Delta))"
-date: 2026-12-02
+date: 2026-12-07
 categories: technote
 tags: [technote]
 ---
@@ -16,7 +16,7 @@ tags: [technote]
         }
     };
 </script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+<script defer src="[https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js](https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js)"></script>
 
 
 <style>
@@ -65,7 +65,7 @@ tags: [technote]
 
 두 방식의 핵심 차이는 <b>"변경 이력을 모두 추적할 것인가(CDC)"</b>, 아니면 <b>"특정 시점의 최종 결과만 반영할 것인가(최종 DELTA)"</b>에 있습니다.
 
-1. CDC (Change Data Capture)
+1\. CDC (Change Data Capture)
 
 데이터베이스에서 발생하는 <b>모든 변경 사항(Insert, Update, Delete)을 실시간 또는 준실시간으로 포착</b>하여 대상 시스템에 전달하는 기술입니다.
 
@@ -76,7 +76,7 @@ tags: [technote]
 - <b>장점:</b> 실시간성이 뛰어나며, 원본 DB에 부하를 거의 주지 않고 모든 변경 히스토리를 보존할 수 있습니다.  
 - <b>단점:</b> 구축 및 운영 복잡도가 높고, 로그 보관 주기 관리 등 인프라 설정이 까다로울 수 있습니다.
 
-2. 최종 DELTA (Final Delta / Net Change)
+2\. 최종 DELTA (Final Delta / Net Change)
 
 일정 주기(배치)마다 원본 데이터와 대상 데이터를 비교하거나 특정 기준(수정일시 등)을 통해 <b>최종적으로 변경된 상태(Net Change)만 추출</b>하여 반영하는 방식입니다.
 
